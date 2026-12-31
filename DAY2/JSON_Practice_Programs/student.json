@@ -1,0 +1,19 @@
+{
+    "students": [
+        {
+            "name": "Ahad",
+            "age": 22,
+            "major": "Computer Science"
+        },
+        {
+            "name": "IDKS",
+            "age": 21,
+            "major": "Information Technology"
+        },
+        {
+            "name": "Newperson",
+            "age": 22,
+            "major": "Mathematics"
+        }
+    ]
+}
